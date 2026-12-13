@@ -1,13 +1,9 @@
 body {
-    background-color: beige;
+    background-color: lightblue;
     font-family: Arial, sans-serif;
-    text-align: center;
 }
 
 h1 {
-    color: orchid;
-}
-
-p {
-    font-size: 18px;
+    color: darkblue;
+    text-align: center;
 }
