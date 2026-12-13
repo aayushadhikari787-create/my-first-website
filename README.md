@@ -9,4 +9,8 @@ This is my first website created using HTML, CSS and JavaScript. It is developed
 
 ## Student Information
 - Name: Aayusha
-- Roll Number: 2
+- Roll Number: 2## Website Publication
+
+This website is published online using GitHub Pages.
+
+- 
